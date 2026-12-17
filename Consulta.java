@@ -1,6 +1,7 @@
 public class Consulta {
 
-    public static void consultarSaldo(double saldo) {
+    
+    public static void c(double saldo) {
         System.out.println("Saldo disponível: R$ " + saldo);
     }
 }
